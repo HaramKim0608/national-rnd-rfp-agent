@@ -1,0 +1,11 @@
+# 코어 에이전트(CLI, 로컬 웹 UI, Gemini/OpenAI REST API 호출, DOCX/HWPX 파싱, MD/HTML/JSON 출력)는
+# Python 표준 라이브러리만으로 동작하며, HWP 5.0 바이너리 파싱은 olefile을 사용합니다.
+# 아래 패키지는 복합 한글 PDF 파싱 강화, 공식 SDK, 또는 Word(.docx) 출력을 원할 때 선택적으로 설치하세요.
+
+# olefile>=0.46        # HWP 5.0 바이너리 텍스트 추출 (Anaconda 기본 포함)
+# pypdf>=4.0.0         # 복합/CID 폰트 한글 PDF 추출 권장
+# pymupdf>=1.23.0      # 고성능 한글 PDF 추출 대안
+# google-genai>=1.0.0  # Gemini 공식 SDK
+# openai>=1.50.0       # OpenAI 공식 SDK
+# python-docx>=1.1.0   # Word(.docx) 내보내기
+# pytest>=7.0.0        # 테스트 실행

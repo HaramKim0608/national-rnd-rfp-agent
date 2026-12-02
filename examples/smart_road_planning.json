@@ -1,0 +1,30 @@
+{
+  "rfp_number": "1",
+  "rfp_type": "기획연구",
+  "project_title": "LLM과 모듈형 장비를 결합한 지능형 도로관리 시스템 기획",
+  "program_name": "국토교통과학기술 연구개발 기획사업",
+  "tech_field": "국토교통 / 스마트 도로관리·AI",
+  "background_and_purpose": "도로 시설물 및 자산 정보의 보안 주권을 확보하고 관리기관의 전문 인력 부족과 실무 숙련도 격차를 해소하기 위해, 공공기관 내부망 기반 폐쇄형 LLM과 모듈형 도로상태 조사장비를 결합하여 조사·분석·의사결정보고 전 과정을 자동화하는 통합 AI PMS 솔루션 기술개발 사전기획이 필요함.",
+  "core_research_topics": [
+    "도로관리에 특화된 폐쇄형 LLM 및 AI 자동분석 기반 PMS 통합 의사결정 지원 플랫폼 개발",
+    "복합센서 융합·엣지 AI 기반 도로상태 조사장비 및 능동형 현장진단 하드웨어 개발",
+    "AI PMS 통합 플랫폼 및 모듈형 조사장비의 실제 도로 운영환경 현장 검증 및 운영 표준화"
+  ],
+  "total_budget_krw_million": 80,
+  "duration_months": 8,
+  "trl_start": 3,
+  "trl_end": 7,
+  "support_type": "지정공모",
+  "ministry_or_agency": "국토교통부 / 국토교통과학기술진흥원(KAIA)",
+  "target_kpis": [
+    "도로포장 손상 자동 인식 및 상태등급 산출 정확도 95% 이상 확보",
+    "폐쇄형 LLM 기반 조사-분석-보고서 작성 소요시간 기존 대비 70% 이상 단축",
+    "고속국도·일반국도·지방도 통합 호환 표준 조사 프로토콜 및 API 규격 수립"
+  ],
+  "security_grade": "일반과제",
+  "tech_stack_or_constraints": "공공기관 내부망 폐쇄형(Closed) LLM 운영, HD Map·GIS 및 기존 PMS 표준 API 연계, LiDAR·고해상도 카메라·GNSS/IMU 모듈화",
+  "special_conditions": [
+    "기획연구 추진 과정에서 전국 지방국토관리청 및 도로관리기관 실무자 의견수렴을 반영하여 현장 적용성 제고"
+  ],
+  "evaluation_focus": "기존 PMS 연계 실용성, 폐쇄형 AI 보안성 및 전국 도로 위계별 확산 가능성 중점 검토"
+}

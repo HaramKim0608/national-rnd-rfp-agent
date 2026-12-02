@@ -1,0 +1,33 @@
+{
+  "project_title": "온디바이스 생성형 AI용 초저전력 NPU 핵심 IP 및 자동 컴파일러 개발",
+  "program_name": "차세대 지능형 반도체 기술개발사업",
+  "tech_field": "AI 반도체 / 시스템반도체",
+  "background_and_purpose": "모바일·엣지 디바이스에서 대규모 언어모델(SLM/LLM)을 클라우드 의존 없이 실시간 구동하기 위해 메모리 대역폭 병목과 전력 소모 한계를 극복하는 국산 초저전력 NPU 원천 IP 및 SW 스택 확보가 시급함.",
+  "core_research_topics": [
+    "트랜스포머 연산 최적화 초저전력 NPU 코어 아키텍처 및 RTL IP 설계",
+    "INT4/FP8 혼합정밀도 양자화 및 하드웨어 친화적 경량화 엔진 개발",
+    "다중 AI 프레임워크(PyTorch/ONNX) 지원 자동 그래프 컴파일러 및 런타임 SDK 개발",
+    "FPGA/MPW 시제품 제작 및 엣지 단말 탑재 실증 검증"
+  ],
+  "total_budget_krw_million": 4500,
+  "duration_months": 36,
+  "trl_start": 3,
+  "trl_end": 6,
+  "support_type": "품목지정",
+  "ministry_or_agency": "과학기술정보통신부 / 정보통신기획평가원(IITP)",
+  "target_kpis": [
+    "NPU 에너지 효율 >= 25 TOPS/W (INT4 기준)",
+    "7B 파라미터 SLM 토큰 생성 지연시간 <= 15 ms/token",
+    "양자화 적용 후 모델 정확도 저하율 <= 1.5%p (MMLU 벤치마크 기준)",
+    "컴파일러 연산자 지원율 >= 95% (표준 ONNX Opset 기준)"
+  ],
+  "stage_structure": "1단계(24개월) + 2단계(12개월)",
+  "consortium_requirement": "산·학·연 컨소시엄 필수(주관연구개발기관은 국내 팹리스 중소·중견기업, 대학·출연연 공동연구 참여 권장)",
+  "security_grade": "일반과제",
+  "tech_stack_or_constraints": "RISC-V 제어 코어 호환, MLIR 기반 컴파일러 파이프라인, 공개 SW 라이선스(Apache 2.0) 준수",
+  "special_conditions": [
+    "2단계 최종평가 시 국가공인시험인증기관(KOLAS) 시험성적서 및 수요기업 엣지 보드 실증 확인서 제출 필수",
+    "연구개발 산출물 중 핵심 컴파일러 툴체인의 일부 모듈은 오픈소스로 공개하여 국내 생태계 확산 유도"
+  ],
+  "evaluation_focus": "세계최고수준(글로벌 빅테크 엣지 NPU) 대비 전력효율 차별성 및 국내 수요기업 탑재 가능성 중점 평가"
+}
